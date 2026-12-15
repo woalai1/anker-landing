@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anker Wächter – Ankerwache mit lautem Alarm</title>
+<meta name="description" content="GPS-Ankerwache für Android. Alarmt, wenn du abtreibst – auch im Nicht-Stören-Modus und bei gesperrtem Bildschirm.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root{
+    --b:#0c2040; --b2:#16325c; --w:#ffffff; --t:#e8eef7; --m:#9fb3cc;
+    --a:#3b82f6; --g:#34d399;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--b);color:var(--t);line-height:1.6}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  header{padding:28px 0;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  header img{width:48px;height:48px;border-radius:12px}
+  .brand{font-weight:800;font-size:20px;letter-spacing:.2px}
+  nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
+  nav a{color:var(--m);text-decoration:none}
+  nav a:hover{color:#fff}
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 60px}
+  .hero h1{font-size:44px;line-height:1.15;margin:0 0 16px}
+  .hero p{font-size:18px;color:var(--m);margin:0 0 28px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{background:var(--a);color:#fff;padding:14px 22px;border-radius:12px;text-decoration:none;font-weight:700}
+  .btn.ghost{background:transparent;border:1px solid #2b4a72;color:#cfe0f5}
+  .hero img{width:100%;border-radius:18px}
+  h2{font-size:30px;margin:70px 0 8px}
+  .lead{color:var(--m);margin:0 0 28px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:var(--b2);border:1px solid #23426e;border-radius:16px;padding:22px}
+  .card h3{margin:0 0 8px;font-size:17px}
+  .card p{margin:0;color:var(--m);font-size:15px}
+  .sym{font-size:22px;display:block;margin-bottom:10px}
+  .dash{color:var(--m)}
+  table{width:100%;border-collapse:collapse;margin-top:18px}
+  th,td{padding:12px 10px;border-bottom:1px solid #23426e;text-align:left;font-size:15px}
+  th{color:var(--m);font-weight:600}
+  td:first-child{font-weight:600}
+  .yes{color:var(--g)}
+  .no{color:#5b7091}
+  .price{font-size:38px;font-weight:900;margin:10px 0 4px}
+  .price small{font-size:15px;font-weight:600;color:var(--m)}
+  footer{margin-top:80px;padding:32px 0;border-top:1px solid #23426e;color:var(--m);font-size:14px}
+  footer a{color:#cfe0f5}
+  .shot{border:1px solid #23426e;border-radius:16px;width:100%;display:block}
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+  .shots figure{margin:0;background:var(--b2);border:1px solid #23426e;border-radius:14px;
+                overflow:hidden;display:flex;flex-direction:column}
+  .shots img{width:100%;display:block;aspect-ratio:9/19.5;object-fit:cover;object-position:top}
+  .shots figcaption{padding:10px 12px;font-size:13px;color:var(--m);line-height:1.35}
+  @media(max-width:760px){.shots{grid-template-columns:repeat(2,1fr)}}
+  .lang{display:flex;gap:8px;font-size:13px;margin-left:auto}
+  .lang a{color:var(--m);text-decoration:none;padding:4px 8px;border-radius:8px}
+  .lang a.on{background:#23426e;color:#fff}
+  @media(max-width:760px){
+    .hero{grid-template-columns:1fr}
+    .grid{grid-template-columns:1fr}
+    .shots{grid-template-columns:repeat(2,1fr)}
+    .hero h1{font-size:32px}
+    nav{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="Anker Wächter Icon">
+    <div class="brand">Anker Wächter</div>
+    <div class="lang">
+      <a class="on" href="index.html">Deutsch</a>
+      <a href="en.html">English</a>
+      <a href="es.html">Español</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Der Anker hält.<br>Sag mir Bescheid,<br>bevor er es nicht mehr tut.</h1>
+      <p>Anker Wächter merkt sich die Position deines Ankers und vergleicht sie alle 10&nbsp;Sekunden
+         mit deinem GPS. Treibst du weiter ab als eingestellt, klingelt es – laut, auch im
+         Nicht-Stören-Modus und bei gesperrtem Bildschirm.</p>
+      <div class="btns">
+        <a class="btn" href="#" id="playlink">Bald im Google Play</a>
+        <a class="btn ghost" href="#features">Was die App kann</a>
+      </div>
+    </div>
+    <img src="play-feature-graphic-1024x500.png" alt="Anker Wächter Vorschau">
+  </section>
+
+  <h2 id="features">Was die App kann</h2>
+  <p class="lead">Gebaut für die Ruhe an Bord – nicht für Statistiken am Schreibtisch.</p>
+  <div class="grid">
+    <div class="card"><span class="sym">🔔</span><h3>Alarm, der durchkommt</h3>
+      <p>Eigener Alarmkanal mit erzwungener Hörbarkeit. Kein stummes Vibrieren – ein echter Wecker.</p></div>
+    <div class="card"><span class="sym">🧭</span><h3>Winddreher-Warnung</h3>
+      <p>Dreht der Wind um mehr als 60 Grad, meldet sich die App zusätzlich.</p></div>
+    <div class="card"><span class="sym">🗺</span><h3>Karte &amp; Verlauf</h3>
+      <p>Fingerzoom, maßstabsgerechter Ankerkreis, Satellit oder OSM. Positionsverlauf als Linie oder Punkte.</p></div>
+    <div class="card"><span class="sym">🌊</span><h3>Wind, Wellen, Tiefe</h3>
+      <p>Aktuelle Werte und 14-Stunden-Vorhersage. Wassertiefe über EMODnet.</p></div>
+    <div class="card"><span class="sym">🗂</span><h3>Ankerplatz-Historie</h3>
+      <p>Dauer, Schwojweite, Alarme, max. Wind und max. Welle. Export als GPX oder Markdown.</p></div>
+    <div class="card"><span class="sym">🩺</span><h3>Systemcheck</h3>
+      <p>Prüft Alarmton, Akku-Schutz, Vollbild und Winddreher – bevor du die Nacht an Bord verbringst.</p></div>
+  </div>
+
+  <h2>Was gratis bleibt – und was Pro ist</h2>
+  <p class="lead">Was nachts das Boot schützt, verkaufen wir nicht. Bezahlt wird Komfort und Auswertung.</p>
+  <table>
+    <thead><tr><th></th><th>Gratis</th><th>Lifetime</th></tr></thead>
+    <tbody>
+      <tr><td>Alarm, Alarmton auch im DND</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>GPS-Verlust-Warnung</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Karte, Wetter-Basis, Tiefe</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Winddreher-Alarm</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Alle sechs Sprachen</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Ankerplätze</td><td>1 (wird ersetzt)</td><td class="yes">50</td></tr>
+      <tr><td>Positionsverlauf</td><td>1 Stunde</td><td class="yes">12 Stunden</td></tr>
+      <tr><td>Nachtmodus</td><td class="no">–</td><td class="yes">✓</td></tr>
+      <tr><td>Telegram-Weiterleitung</td><td class="no">–</td><td class="yes">✓</td></tr>
+      <tr><td>Wetter-Detail &amp; Vorhersage</td><td class="no">–</td><td class="yes">✓</td></tr>
+    </tbody>
+  </table>
+  <div class="price">9,89 € <small>einmalig · Lifetime · kein Abo</small></div>
+
+  <h2 id="shots">Im Bild</h2>
+  <p class="lead">Screenshots folgen.</p>
+  <div class="shots">
+    <figure><img src="shots/status.jpg" alt="Ankerstatus"><figcaption>Ankerstatus: Kreis, Wind, Position</figcaption></figure>
+    <figure><img src="shots/map.jpg" alt="Karte"><figcaption>Karte mit Umgebung</figcaption></figure>
+    <figure><img src="shots/anchors.jpg" alt="Ankerplätze"><figcaption>Ankerplätze mit Verlauf</figcaption></figure>
+    <figure><img src="shots/sprachen.jpg" alt="Sprachen"><figcaption>Sechs Sprachen</figcaption></figure>
+  </div>
+
+  <footer>
+    <p>© Wolfgang Aigner · Gamandergasse 26, A-1140 Wien · <a href="mailto:waigner66@gmail.com">waigner66@gmail.com</a></p>
+    <p><a href="datenschutz.html">Datenschutzerklärung</a> · <a href="impressum.html">Impressum</a></p>
+  </footer>
+</div>
+</body>
+</html>

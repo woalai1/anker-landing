@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anker Wächter – Anchor watch with a loud alarm</title>
+<meta name="description" content="GPS anchor watch for Android. Alerts you when you drift – even in Do Not Disturb and with the screen locked.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root{--b:#0c2040;--b2:#16325c;--w:#fff;--t:#e8eef7;--m:#9fb3cc;--a:#3b82f6;--g:#34d399}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--b);color:var(--t);line-height:1.6}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  header{padding:28px 0;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  header img{width:48px;height:48px;border-radius:12px}
+  .brand{font-weight:800;font-size:20px}
+  .lang{display:flex;gap:8px;font-size:13px;margin-left:auto}
+  .lang a{color:var(--m);text-decoration:none;padding:4px 8px;border-radius:8px}
+  .lang a.on{background:#23426e;color:#fff}
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 60px}
+  .hero h1{font-size:44px;line-height:1.15;margin:0 0 16px}
+  .hero p{font-size:18px;color:var(--m);margin:0 0 28px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{background:var(--a);color:#fff;padding:14px 22px;border-radius:12px;text-decoration:none;font-weight:700}
+  .btn.ghost{background:transparent;border:1px solid #2b4a72;color:#cfe0f5}
+  .hero img{width:100%;border-radius:18px}
+  h2{font-size:30px;margin:70px 0 8px}
+  .lead{color:var(--m);margin:0 0 28px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:var(--b2);border:1px solid #23426e;border-radius:16px;padding:22px}
+  .card h3{margin:0 0 8px;font-size:17px}
+  .card p{margin:0;color:var(--m);font-size:15px}
+  .sym{font-size:22px;display:block;margin-bottom:10px}
+  table{width:100%;border-collapse:collapse;margin-top:18px}
+  th,td{padding:12px 10px;border-bottom:1px solid #23426e;text-align:left;font-size:15px}
+  th{color:var(--m);font-weight:600}
+  td:first-child{font-weight:600}
+  .yes{color:var(--g)} .no{color:#5b7091}
+  .price{font-size:38px;font-weight:900;margin:10px 0 4px}
+  .price small{font-size:15px;font-weight:600;color:var(--m)}
+  footer{margin-top:80px;padding:32px 0;border-top:1px solid #23426e;color:var(--m);font-size:14px}
+  footer a{color:#cfe0f5}
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+  .shots figure{margin:0;background:var(--b2);border:1px solid #23426e;border-radius:14px;
+                overflow:hidden;display:flex;flex-direction:column}
+  .shots img{width:100%;display:block;aspect-ratio:9/19.5;object-fit:cover;object-position:top}
+  .shots figcaption{padding:10px 12px;font-size:13px;color:var(--m);line-height:1.35}
+  @media(max-width:760px){.shots{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:760px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.shots{grid-template-columns:1fr}.hero h1{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="Anker Wächter icon">
+    <div class="brand">Anker Wächter</div>
+    <div class="lang">
+      <a href="index.html">Deutsch</a>
+      <a class="on" href="en.html">English</a>
+      <a href="es.html">Español</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>The anchor holds.<br>Let me know<br>before it doesn't.</h1>
+      <p>Anker Wächter remembers where you dropped anchor and compares it with your GPS every 10&nbsp;seconds.
+         Drift further than you set, and it rings – loud, even in Do Not Disturb and with the screen locked.</p>
+      <div class="btns">
+        <a class="btn" href="#" id="playlink">Coming to Google Play</a>
+        <a class="btn ghost" href="#features">What it does</a>
+      </div>
+    </div>
+    <img src="play-feature-graphic-1024x500.png" alt="Anker Wächter preview">
+  </section>
+
+  <h2 id="features">What it does</h2>
+  <p class="lead">Built for peace on board – not for statistics on a desk.</p>
+  <div class="grid">
+    <div class="card"><span class="sym">🔔</span><h3>An alarm that gets through</h3>
+      <p>Its own alarm channel with enforced audibility. No silent buzz – a real alarm clock.</p></div>
+    <div class="card"><span class="sym">🧭</span><h3>Wind shift warning</h3>
+      <p>If the wind turns by more than 60 degrees, the app tells you as well.</p></div>
+    <div class="card"><span class="sym">🗺</span><h3>Map &amp; track</h3>
+      <p>Pinch zoom, correctly scaled anchor circle, satellite or OSM. Position track as line or dots.</p></div>
+    <div class="card"><span class="sym">🌊</span><h3>Wind, waves, depth</h3>
+      <p>Current values and a 14-hour forecast. Water depth from EMODnet.</p></div>
+    <div class="card"><span class="sym">🗂</span><h3>Anchorage history</h3>
+      <p>Duration, swing, alarms, max wind and max wave. Export as GPX or Markdown.</p></div>
+    <div class="card"><span class="sym">🩺</span><h3>System check</h3>
+      <p>Checks alarm sound, battery protection, full screen and wind shift – before the night on board.</p></div>
+  </div>
+
+  <h2>What stays free – and what is Pro</h2>
+  <p class="lead">We don't sell what protects the boat at night. You pay for comfort and analysis.</p>
+  <table>
+    <thead><tr><th></th><th>Free</th><th>Lifetime</th></tr></thead>
+    <tbody>
+      <tr><td>Alarm, alarm sound even in DND</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>GPS loss warning</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Map, basic weather, depth</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Wind shift alarm</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>All six languages</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Anchorages</td><td>1 (replaced)</td><td class="yes">50</td></tr>
+      <tr><td>Position track</td><td>1 hour</td><td class="yes">12 hours</td></tr>
+      <tr><td>Night mode</td><td class="no">–</td><td class="yes">✓</td></tr>
+      <tr><td>Telegram forwarding</td><td class="no">–</td><td class="yes">✓</td></tr>
+      <tr><td>Weather detail &amp; forecast</td><td class="no">–</td><td class="yes">✓</td></tr>
+    </tbody>
+  </table>
+  <div class="price">€9.89 <small>once · lifetime · no subscription</small></div>
+
+  <h2 id="shots">Screenshots</h2>
+  <p class="lead">Coming soon.</p>
+  <div class="shots">
+    <figure><img src="shots/status.jpg" alt="Ankerstatus"><figcaption>Anchor status: circle, wind, position</figcaption></figure>
+    <figure><img src="shots/map.jpg" alt="Karte"><figcaption>Map with surroundings</figcaption></figure>
+    <figure><img src="shots/anchors.jpg" alt="Ankerplätze"><figcaption>Anchorages with history</figcaption></figure>
+    <figure><img src="shots/sprachen.jpg" alt="Sprachen"><figcaption>Six languages</figcaption></figure>
+  </div>
+
+  <footer>
+    <p>© Wolfgang Aigner · Gamandergasse 26, A-1140 Vienna · <a href="mailto:waigner66@gmail.com">waigner66@gmail.com</a></p>
+    <p><a href="datenschutz.html">Privacy policy</a> · <a href="impressum.html">Legal notice</a></p>
+  </footer>
+</div>
+</body>
+</html>
