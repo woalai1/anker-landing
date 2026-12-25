@@ -34,6 +34,11 @@
         padding:18px 20px;margin:26px 0;color:#cfe0f5;font-size:15px}
   a{color:#9fc8ff}
   footer{margin-top:70px;padding:28px 0;border-top:1px solid #23426e;color:var(--m);font-size:14px}
+  .shots2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0 4px}
+  .shots2 figure{margin:0;background:#0a1830;border:1px solid #23426e;border-radius:12px;overflow:hidden}
+  .shots2 img{width:100%;display:block;object-fit:contain;max-height:420px}
+  .shots2 figcaption{padding:8px 10px;font-size:13px;color:var(--m)}
+  @media(max-width:600px){.shots2{grid-template-columns:1fr}}
   @media(max-width:700px){h1{font-size:30px}}
 </style>
 </head>
@@ -86,6 +91,17 @@
     Oben im Profil steht die <b>E-Mail-Adresse</b>, mit der du angemeldet bist. Das ist die Adresse,
     die der Entwickler braucht. Alternativ: Play Store → Menü → <b>Konto</b>.
   </div>
+  <div class="shots2">
+    <figure>
+      <img src="play-store-profile.png" alt="Google Play Store Profilbild oben rechts">
+      <figcaption>1. Play Store öffnen – oben rechts auf dein Profilbild tippen (roter Kreis).</figcaption>
+    </figure>
+    <figure>
+      <img src="play-user.png" alt="Profilseite mit der E-Mail-Adresse">
+      <figcaption>2. Oben im Profil steht deine E-Mail-Adresse – das ist die Adresse für die Testerliste.</figcaption>
+    </figure>
+  </div>
+
 
   <div class="note">
     <b>Wichtig:</b> Die Tester-Adresse muss <b>vor</b> dem Öffnen des Einladungslinks eingetragen sein.

@@ -34,6 +34,11 @@
         padding:18px 20px;margin:26px 0;color:#cfe0f5;font-size:15px}
   a{color:#9fc8ff}
   footer{margin-top:70px;padding:28px 0;border-top:1px solid #23426e;color:var(--m);font-size:14px}
+  .shots2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0 4px}
+  .shots2 figure{margin:0;background:#0a1830;border:1px solid #23426e;border-radius:12px;overflow:hidden}
+  .shots2 img{width:100%;display:block;object-fit:contain;max-height:420px}
+  .shots2 figcaption{padding:8px 10px;font-size:13px;color:var(--m)}
+  @media(max-width:600px){.shots2{grid-template-columns:1fr}}
   @media(max-width:700px){h1{font-size:30px}}
 </style>
 </head>
@@ -86,6 +91,17 @@
     Arriba del perfil aparece la <b>dirección de correo</b> con la que estás conectado. Esa es la dirección
     que necesita el desarrollador. O bien: Play Store → menú → <b>Cuenta</b>.
   </div>
+  <div class="shots2">
+    <figure>
+      <img src="play-store-profile.png" alt="Foto de perfil en Google Play Store arriba a la derecha">
+      <figcaption>1. Abre Play Store – toca tu foto de perfil arriba a la derecha (círculo rojo).</figcaption>
+    </figure>
+    <figure>
+      <img src="play-user.png" alt="Página de perfil con la dirección de correo">
+      <figcaption>2. Arriba en el perfil aparece tu dirección de correo – esa es la dirección para la lista de testers.</figcaption>
+    </figure>
+  </div>
+
 
   <div class="note">
     <b>Importante:</b> la dirección de tester debe estar en la lista <b>antes</b> de abrir el enlace de invitación.
