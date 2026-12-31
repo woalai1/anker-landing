@@ -34,6 +34,7 @@
         padding:18px 20px;margin:26px 0;color:#cfe0f5;font-size:15px}
   a{color:#9fc8ff}
   footer{margin-top:70px;padding:28px 0;border-top:1px solid #23426e;color:var(--m);font-size:14px}
+  h2.appTitle{font-size:22px;margin:34px 0 6px}
   .shots2{display:grid;grid-template-columns:1fr;gap:14px;margin:16px 0 4px;max-width:520px}
   .shots2 figure{margin:0;background:#0a1830;border:1px solid #23426e;border-radius:12px;overflow:hidden}
   .shots2 img{width:100%;display:block;object-fit:contain}
@@ -55,14 +56,27 @@
   </header>
 
   <h1>Tester werden</h1>
-  <p class="lead">So testest du Anker Wächter über Google Play – und findest deinen Google-Play-User-Namen.</p>
+  <p class="lead">So testest du Anker Wächter über Google Play – in vier Schritten.</p>
 
   <div class="step">
     <h2>1. E-Mail-Adresse an den Entwickler schicken</h2>
     <p>Schreib an <a href="mailto:waigner26@gmail.com?subject=Anker%20W%C3%A4chter%20Testen">waigner26@gmail.com</a>
        und nenne die <b>Gmail-Adresse</b>, mit der du im Google Play Store angemeldet bist.
-       Diese Adresse wird im Play-Console-Testerliste eingetragen.</p>
-    <p>Andere Adressen als die Store-Adresse funktionieren nicht – der Play Store erkennt den Tester an der Adresse.</p>
+       Diese Adresse wird in die Play-Console-Testerliste eingetragen. Nur die Store-Adresse funktioniert.</p>
+    <p><b>Wo finde ich meine Google-Play-Adresse?</b><br>
+       Play Store öffnen → oben rechts auf dein Profilbild (Kreis) tippen → oben im Profil steht die E-Mail-Adresse.
+       Alternativ: Play Store → Menü → <b>Konto</b>.</p>
+  </div>
+
+  <div class="shots2">
+    <figure>
+      <img src="play-store-profile.png" alt="Google Play Store Profilbild oben rechts">
+      <figcaption>1. Play Store öffnen – oben rechts auf dein Profilbild tippen (roter Kreis).</figcaption>
+    </figure>
+    <figure>
+      <img src="play-user.png" alt="Profilseite mit der E-Mail-Adresse">
+      <figcaption>2. Oben im Profil steht deine E-Mail-Adresse – das ist die Adresse für die Testerliste.</figcaption>
+    </figure>
   </div>
 
   <div class="step">
@@ -70,6 +84,8 @@
     <p>Du bekommst von mir einen Einladungslink in der Form:</p>
     <p><code>https://play.google.com/apps/testing/com.viennaDev.AnkerWaechter</code></p>
     <p>Öffne den Link auf dem <b>Android-Handy</b>, mit dem du im Play Store angemeldet bist.</p>
+    <p><b>Wichtig:</b> Die Tester-Adresse muss <b>vor</b> dem Öffnen eingetragen sein –
+       sonst sagt Play „Gesuch nicht gefunden".</p>
   </div>
 
   <div class="step">
@@ -86,23 +102,10 @@
   </div>
 
   <div class="note">
-    <b>Wo finde ich meine Google-Play-User-Adresse?</b><br>
-    Öffne die <b>Google Play Store</b>-App – oben rechts ist dein Profilbild (Kreis). Tippe darauf.
-    Oben im Profil steht die <b>E-Mail-Adresse</b>, mit der du angemeldet bist. Das ist die Adresse,
-    die der Entwickler braucht. Alternativ: Play Store → Menü → <b>Konto</b>.
-  </div>
-  <div class="shots2">
-    <figure>
-      <img src="play-store-profile.png" alt="Google Play Store Profilbild oben rechts">
-      <figcaption>1. Play Store öffnen – oben rechts auf dein Profilbild tippen (roter Kreis).</figcaption>
-    </figure>
-    <figure>
-      <img src="play-user.png" alt="Profilseite mit der E-Mail-Adresse">
-      <figcaption>2. Oben im Profil steht deine E-Mail-Adresse – das ist die Adresse für die Testerliste.</figcaption>
-    </figure>
+    <b>Pro-Funktionen testen:</b> Im Pro-Bildschirm gibt es einen Testknopf. Er schaltet die volle Version 5 Minuten lang frei – einmal in 24 Stunden.
   </div>
 
-
+  <h2 class="appTitle">Einblick in die App</h2>
   <div class="shots2">
     <figure>
       <img src="shots/status.jpg" alt="Ankerstatus: Kreis, Wind, Position">
@@ -130,13 +133,9 @@
     </figure>
   </div>
 
-  <div class="note">
-    <b>Wichtig:</b> Die Tester-Adresse muss <b>vor</b> dem Öffnen des Einladungslinks eingetragen sein.
-    Trittst du früher bei, sagt Play „Gesuch nicht gefunden".
-  </div>
 
   <div class="note">
-    <b>Pro-Funktionen testen:</b> Im Pro-Bildschirm gibt es einen Testknopf. Er schaltet die volle Version 5 Minuten lang frei – einmal in 24 Stunden.
+    <b>Mehr zur App:</b> <a href="index.html">Anker Wächter – Startseite</a>
   </div>
 
   <footer>
